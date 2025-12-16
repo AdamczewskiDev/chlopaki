@@ -9,10 +9,10 @@ globalThis.__BUILD_MANIFEST = {
   "lowPriorityFiles": [],
   "rootMainFiles": [
     "static/chunks/5a07dd88a501da76.js",
-    "static/chunks/766b2179ae9e4f3a.js",
+    "static/chunks/45e4215222109320.js",
     "static/chunks/a5e49b84907ae2a8.js",
-    "static/chunks/2e717aa1f5860800.js",
-    "static/chunks/turbopack-3f02ab0ff41cc337.js"
+    "static/chunks/52e9b0ced871133d.js",
+    "static/chunks/turbopack-c1b05636a134c16b.js"
   ]
 };
 globalThis.__BUILD_MANIFEST.lowPriorityFiles = [

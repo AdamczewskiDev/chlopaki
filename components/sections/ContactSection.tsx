@@ -1,4 +1,4 @@
-import { ContactForm } from '@/components/forms/ContactForm'
+import { ContactFormFormspree } from '@/components/forms/ContactFormFormspree'
 import { Phone, Mail, MapPin } from 'lucide-react'
 
 export function ContactSection() {
@@ -12,7 +12,7 @@ export function ContactSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           {/* Formularz */}
           <div>
-            <ContactForm />
+            <ContactFormFormspree />
           </div>
 
           {/* Dane kontaktowe */}
@@ -66,4 +66,3 @@ export function ContactSection() {
     </section>
   )
 }
-

@@ -1,0 +1,46 @@
+# BMAD BMM Workflow Initialization Configuration
+# This file configures the workflow initialization process
+
+workflow:
+  name: "Workflow Initialization"
+  version: "1.0.0"
+  description: "Initializes the project structure for BMAD BMM workflows"
+
+initialization:
+  directories:
+    - path: "docs/product-brief"
+      description: "Product brief documents"
+    - path: "docs/prd"
+      description: "Product Requirements Documents"
+    - path: "docs/architecture"
+      description: "Architecture documents and diagrams"
+    - path: "docs/epics-stories"
+      description: "Epics and user stories"
+    - path: "docs/tech-specs"
+      description: "Technical specifications"
+    - path: "docs/ux-design"
+      description: "UX design documents and wireframes"
+    - path: "docs/test-architecture"
+      description: "Test architecture and test plans"
+    - path: "docs/sprints"
+      description: "Sprint planning and status documents"
+    - path: "docs/workflows"
+      description: "Workflow execution logs and artifacts"
+    - path: "docs/sprint-artifacts"
+      description: "Sprint artifacts and deliverables"
+    - path: ".workflow/config"
+      description: "Workflow configuration files"
+    - path: ".workflow/state"
+      description: "Workflow state files"
+    - path: ".workflow/artifacts"
+      description: "Workflow execution artifacts"
+
+  files:
+    - path: ".workflow/README.md"
+      description: "Workflow system documentation"
+    - path: "docs/README.md"
+      description: "Documentation index"
+
+status: "initialized"
+initialized_at: "${timestamp}"
+
